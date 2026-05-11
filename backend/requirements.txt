@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary
+geoalchemy2
+redis
+httpx
+python-jose[cryptography]
+passlib
+bcrypt>=4.0,<5
+python-dotenv
+email-validator

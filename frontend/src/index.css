@@ -1,0 +1,61 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --primary:       #3B5240;
+  --primary-dark:  #2A3C2F;
+  --primary-mid:   #5A6E5E;
+  --primary-mint:  #7A9E8E;
+  --primary-light: #D4D9B0;
+  --primary-fresh: #8EAA5C;
+  --bg:            #F0F2EA;
+  --card:          #FFFFFF;
+  --text:          #212121;
+  --text-secondary:#5A6E5E;
+  --safe:          #8EAA5C;
+  --caution:       #E8953A;
+  --danger:        #D94F3D;
+  --shadow:        0 2px 8px rgba(59,82,64,0.10);
+  --border:        #D8DDD0;
+}
+
+body, button, input, select, textarea, optgroup, option {
+  font-family: 'Nunito', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+}
+
+input[type="range"] {
+  -webkit-appearance: none;
+  width: 100%;
+  height: 4px;
+  background: #D8DDD0;
+  border-radius: 2px;
+  outline: none;
+  cursor: pointer;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 18px;
+  height: 18px;
+  background: #3B5240;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+input[type="range"]::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  background: #3B5240;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+}
